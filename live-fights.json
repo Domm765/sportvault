@@ -1,0 +1,29 @@
+{
+  "help": "Hand-kept live fights list. One block per fight. Required: title ('A vs B') and date (YYYY-MM-DD). Optional: sport ('boxing' by default, or 'ufc'), imdb (tt1234567 - fill this in if a fight does not show up), network (Netflix, DAZN...), venue, note. Fights are added to the Recently Added rows. Check /live-status on the addon to see which ones were found.",
+  "fights": [
+    { "title": "Amanda Serrano vs Reina Tellez", "date": "2026-01-03", "venue": "San Juan, Puerto Rico" },
+    { "title": "Dalton Smith vs Subriel Matias", "date": "2026-01-10", "venue": "Barclays Center, New York" },
+    { "title": "Raymond Muratalla vs Andy Cruz", "date": "2026-01-24", "venue": "Las Vegas" },
+    { "title": "Shakur Stevenson vs Teofimo Lopez", "date": "2026-01-31", "venue": "New York" },
+    { "title": "Leigh Wood vs Josh Warrington", "date": "2026-02-21", "venue": "Nottingham" },
+    { "title": "Claressa Shields vs Franchon Crews-Dezurn", "date": "2026-02-22", "venue": "Detroit" },
+    { "title": "Moses Itauma vs Jermaine Franklin", "date": "2026-03-28", "venue": "Manchester" },
+    { "title": "Sebastian Fundora vs Keith Thurman", "date": "2026-03-28", "venue": "Las Vegas" },
+    { "title": "Deontay Wilder vs Derek Chisora", "date": "2026-04-04", "venue": "O2 Arena, London" },
+    { "title": "Tyson Fury vs Arslanbek Makhmudov", "date": "2026-04-11", "network": "Netflix", "venue": "Tottenham Hotspur Stadium, London" },
+    { "title": "Conor Benn vs Regis Prograis", "date": "2026-04-11", "venue": "Tottenham Hotspur Stadium, London" },
+    { "title": "Naoya Inoue vs Junto Nakatani", "date": "2026-05-02", "venue": "Tokyo Dome" },
+    { "title": "Gilberto Ramirez vs David Benavidez", "date": "2026-05-02", "venue": "Las Vegas" },
+    { "title": "Daniel Dubois vs Fabio Wardley", "date": "2026-05-09", "venue": "Manchester" },
+    { "title": "Filip Hrgovic vs Dave Allen", "date": "2026-05-16", "venue": "Doncaster" },
+    { "title": "Oleksandr Usyk vs Rico Verhoeven", "date": "2026-05-23", "venue": "Pyramids of Giza, Egypt" },
+    { "title": "Amanda Serrano vs Cheyenne Hanson", "date": "2026-05-30", "venue": "El Paso" },
+    { "title": "Tommy Fury vs Eddie Hall", "date": "2026-06-13", "venue": "Manchester" },
+    { "title": "Jaron Ennis vs Xander Zayas", "date": "2026-06-28", "venue": "Brooklyn" },
+    { "title": "Tyson Fury vs Mariusz Wach", "date": "2026-07-24", "venue": "Pattaya, Thailand" },
+    { "title": "Anthony Joshua vs Kristian Prenga", "date": "2026-07-25", "venue": "Riyadh" },
+    { "title": "Claressa Shields vs Kaye Scott", "date": "2026-08-15", "venue": "Atlanta" },
+    { "title": "Teofimo Lopez vs Rolly Romero", "date": "2026-08-22", "venue": "Las Vegas" },
+    { "title": "Filip Hrgovic vs Moses Itauma", "date": "2026-08-29", "venue": "London" }
+  ]
+}
